@@ -1,0 +1,9 @@
+numpy
+scipy
+matplotlib
+reportlab
+# only needed for real runs:
+datasets
+transformers
+torch
+accelerate
